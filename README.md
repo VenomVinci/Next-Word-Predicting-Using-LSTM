@@ -1,28 +1,25 @@
----
-
 # Next Word Predictor using LSTM
 
-A deep learning project that predicts the **next word in a sentence** using an **LSTM (Long Short-Term Memory) neural network**. This model learns sequential language patterns and generates word-level predictions based on prior context.
+This project implements a Next Word Prediction model using an LSTM neural network.
+The model predicts the next word in a sentence based on previous words.
 
-## 🚀 Features
+## Description
+- Uses LSTM for sequence learning
+- Trained on text data
+- Predicts the most likely next word
 
-* Word-level next word prediction
-* Built using **LSTM** for sequence modeling
-* Text preprocessing with tokenization and padding
-* Trained on custom text data
-* Easily extendable to larger datasets or applications
+## Technologies Used
+- Python
+- TensorFlow / Keras
+- NumPy
 
-## 🧠 Tech Stack
+## Workflow
+1. Text preprocessing and tokenization
+2. Sequence generation
+3. LSTM model training
+4. Next word prediction
 
-* Python
-* TensorFlow / Keras
-* NumPy
-
-## ⚙️ How It Works
-
-1. Text data is cleaned and tokenized
-2. Input sequences are created from text
-3. LSTM model is trained on word sequences
-4. Given an input sentence, the model predicts the next word
-
----
+## Applications
+- Text autocomplete
+- NLP learning project
+- Language modeling
